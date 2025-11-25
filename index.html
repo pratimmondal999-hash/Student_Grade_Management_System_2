@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Grade Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Student Grade Management System</h1>
+
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search by Student Name or ID"
+      autocomplete="off"
+      style="margin-bottom: 1rem; padding: 0.5rem; width: 100%; max-width: 400px; font-size: 1rem;"
+    />
+
+    <form id="studentForm">
+      <input type="text" id="studentName" placeholder="Student Name" required />
+      <input type="number" id="studentId" placeholder="Student ID" required />
+      <div id="subjectsContainer"></div>
+      <div class="buttons-row">
+        <button type="button" id="addSubjectRow">Add Subject Row</button>
+        <button type="submit">Add / Update Student</button>
+      </div>
+    </form>
+
+    <div id="error" class="message"></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>ID</th>
+          <th>Subjects & Marks</th>
+          <th>Total</th>
+          <th>Full Marks</th>
+          <th>Percentage</th>
+          <th>CGPA</th>
+          <th>Grade</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="studentsTable"></tbody>
+    </table>
+
+    <div id="statistics"></div>
+
+    <button id="logoutBtn" style="margin-top:1rem;">Logout</button>
+  </main>
+
+  <script src="logic.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
